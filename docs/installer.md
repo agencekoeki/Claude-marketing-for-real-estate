@@ -10,18 +10,19 @@
 
 1. Ouvrez **Personnaliser**, puis l'onglet **Plugins**. Pas l'onglet des connecteurs : son bouton d'ajout demande l'adresse d'un serveur MCP, ce n'est pas le bon endroit.
 2. Cliquez sur **Ajouter** (ou **+**), puis **Ajouter une place de marché** › **Ajouter à partir d'un référentiel**, collez : `https://github.com/agencekoeki/Claude-marketing-for-real-estate`, puis cliquez sur **Sync**.
-3. Sur la ligne **Mallette immo**, cliquez sur **Ajouter** : les cinq outils arrivent ensemble, et le plugin doit annoncer 5 compétences.
+3. Sur la ligne **Mallette immo**, cliquez sur **Ajouter** : les six outils arrivent ensemble, et le plugin doit annoncer 6 compétences.
 
 Les intitulés changent d'une version de l'application à l'autre. Si vous ne trouvez pas le menu, passez par les fichiers ci-dessous : le résultat est le même, seules les mises à jour se font à la main.
 
 ## 2. claude.ai, par fichiers `.zip` ou `.skill`
 
-1. Téléchargez les cinq outils de la dernière version, au format de votre choix — c'est le même contenu :
+1. Téléchargez les six outils de la dernière version, au format de votre choix — c'est le même contenu :
    - immo-init : [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-init.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-init.skill)
    - immo-parcours : [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-parcours.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-parcours.skill)
    - immo-annonce : [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-annonce.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-annonce.skill)
    - immo-reseaux-sociaux : [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-reseaux-sociaux.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-reseaux-sociaux.skill)
    - immo-penser-savoir : [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-penser-savoir.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-penser-savoir.skill)
+   - immo-matinale : [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-matinale.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-matinale.skill)
    Pas les archives « Source code » de la page des versions : c'est le dépôt entier.
 2. Dans **Personnaliser › Compétences**, importez-les un par un, sans les décompresser.
 3. À chaque nouvelle version, supprimez les anciens et importez les nouveaux.

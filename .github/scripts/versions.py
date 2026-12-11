@@ -12,7 +12,7 @@ Versions de la mallette. Une seule source : la ligne « Version » de chaque SKI
 import argparse, json, pathlib, re, sys
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
-OUTILS = ["immo-init", "immo-parcours", "immo-annonce", "immo-reseaux-sociaux", "immo-penser-savoir"]
+OUTILS = ["immo-init", "immo-parcours", "immo-annonce", "immo-reseaux-sociaux", "immo-penser-savoir", "immo-matinale"]
 DEPOT = "https://github.com/agencekoeki/Claude-marketing-for-real-estate"
 CATALOGUE, PLUGIN, VERSIONS = RACINE / ".claude-plugin" / "marketplace.json", RACINE / ".claude-plugin" / "plugin.json", RACINE / "versions.json"
 

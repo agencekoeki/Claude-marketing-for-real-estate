@@ -5,14 +5,14 @@
     "email": "hello@boostacademy.ai"
   },
   "metadata": {
-    "description": "Mallette IA pour agents immobiliers — cinq skills pour Claude, par Sébastien Grillot",
-    "version": "2.6.0"
+    "description": "Mallette IA pour agents immobiliers — six skills pour Claude, par Sébastien Grillot",
+    "version": "2.7.0"
   },
   "plugins": [
     {
       "name": "mallette-immo",
-      "description": "Cinq outils pour agents immobiliers : installer son profil, creuser ses clients types et son parcours, écrire ses annonces, préparer ses réseaux sociaux et ses carrousels, trier ce qui est su de ce qui est supposé.",
-      "version": "2.6.0",
+      "description": "Six outils pour agents immobiliers : installer son profil, creuser ses clients types et son parcours, écrire ses annonces, préparer ses réseaux sociaux et ses carrousels, trier ce qui est su de ce qui est supposé, préparer sa matinée.",
+      "version": "2.7.0",
       "source": "./"
     }
   ]

@@ -9,7 +9,7 @@ dossier de l'outil à la racine, licence jointe —, et les notes tirées du jou
 import pathlib, re, shutil, sys, zipfile
 
 RACINE = pathlib.Path(__file__).resolve().parents[2]
-OUTILS = ["immo-init", "immo-parcours", "immo-annonce", "immo-reseaux-sociaux", "immo-penser-savoir"]
+OUTILS = ["immo-init", "immo-parcours", "immo-annonce", "immo-reseaux-sociaux", "immo-penser-savoir", "immo-matinale"]
 DEPOT = "https://github.com/agencekoeki/Claude-marketing-for-real-estate"
 IGNORES = {"__pycache__", ".DS_Store"}
 

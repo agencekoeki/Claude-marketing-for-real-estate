@@ -2,6 +2,15 @@
 
 De la plus récente à la plus ancienne. Ce fichier ne sert qu'à la maintenance.
 
+**8.4 — décembre 2026.** Un sixième outil, la matinée. Outils : `immo-matinale` 1.0 ;
+`immo-parcours` 1.10, `immo-annonce` 3.9, `immo-reseaux-sociaux` 10.5 et `immo-penser-savoir` 1.1
+inchangés. `immo-matinale` prépare la matinée de l'agent en un message : ses rendez-vous
+d'aujourd'hui et de demain, les mails à traiter en premier, les relances avec un brouillon prêt et
+sa to-do du jour en cinq lignes. Il lit l'agenda et la boîte mail par les connecteurs, ou ce que
+l'agent colle ; il n'envoie rien et n'écrit aucun fichier. Les scripts de contrôle, de versions
+et de fabrication comptent désormais six outils. Motif : en formation, l'atelier « Mon quotidien »
+fait créer un projet pour le point du matin, et la mallette n'avait rien pour lui.
+
 **8.3 — novembre 2026.** L'affiche d'un bien, conforme. Outils :
 `immo-reseaux-sociaux` 10.5 ; `immo-parcours` 1.10, `immo-annonce` 3.9 et `immo-penser-savoir` 1.1
 inchangés. Une nouvelle référence, `affiche.md` : le liseré « Image modifiée par IA » sous toute

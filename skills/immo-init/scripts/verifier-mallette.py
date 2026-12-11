@@ -19,7 +19,7 @@ import re, sys, pathlib, hashlib, json, subprocess, tempfile
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 MOTEUR = "--moteur" in sys.argv[1:]
 RACINE = pathlib.Path(ARGS[0]) if ARGS else pathlib.Path(__file__).resolve().parents[2]
-OUTILS = ["immo-init", "immo-parcours", "immo-annonce", "immo-reseaux-sociaux", "immo-penser-savoir"]
+OUTILS = ["immo-init", "immo-parcours", "immo-annonce", "immo-reseaux-sociaux", "immo-penser-savoir", "immo-matinale"]
 PRODUCTION = ["immo-parcours", "immo-annonce", "immo-reseaux-sociaux"]
 EPROUVER = PRODUCTION + ["immo-penser-savoir"]
 DEPOT = "https://github.com/agencekoeki/Claude-marketing-for-real-estate"

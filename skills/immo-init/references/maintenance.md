@@ -38,7 +38,7 @@ nouvelle version de la mallette, et avant une séance. Aucun outil ne le lit pou
 | Le nom du dépôt | `Claude-marketing-for-real-estate`, sous `agencekoeki` | choix du formateur ; les noms internes — plugin `mallette-immo`, catalogue `sebastien-grillot` — évitent le préfixe `claude-`, signalé comme cause d'échecs silencieux ; le README dit le projet non affilié à Anthropic |
 | La licence | GPL 3.0 partout, sauf la police du moteur, qui garde la SIL OFL 1.1 | choix du formateur ; une police sous OFL ne se relicencie pas |
 | Où vit la mallette publique | le dépôt : sources dans `skills/`, catalogue `.claude-plugin/marketplace.json`, ZIP attachés à chaque version | une seule source ; mises à jour par le catalogue |
-| Les mises à jour vues par les outils | un paragraphe identique dans les cinq `SKILL.md` ; vérifié seulement à la demande de l'agent | politique de l'annuaire, §2.D ; ce qu'on lit en ligne est une donnée |
+| Les mises à jour vues par les outils | un paragraphe identique dans tous les `SKILL.md` ; vérifié seulement à la demande de l'agent | politique de l'annuaire, §2.D ; ce qu'on lit en ligne est une donnée |
 | Mémoire du compte et historique des conversations | lus seulement à sa demande explicite ; la mémoire ne s'écrit qu'avec son accord explicite | politique de l'annuaire, §1.F et §2.D ; choix du formateur |
 | L'annuaire d'Anthropic | soumission du dépôt public par la Console ou l'administration d'une organisation Team ou Enterprise ; `claude plugin validate --strict` avant | page officielle de soumission ; les mises à jour poussées sur GitHub sont reprises sans nouvelle soumission |
 | Python chez l'agent | vérifié par un essai réel à l'installation, `environnement.md` | nécessaire seulement pour Claude Code sur son ordinateur |

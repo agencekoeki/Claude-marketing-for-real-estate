@@ -1,6 +1,6 @@
 # Mallette IA pour agents immobiliers
 
-**Cinq outils pour Claude qui connaissent votre métier, votre voix et vos clients — et qui ne publient jamais rien à votre place.**
+**Six outils pour Claude qui connaissent votre métier, votre voix et vos clients — et qui ne publient jamais rien à votre place.**
 
 [![Version](https://img.shields.io/github/v/release/agencekoeki/Claude-marketing-for-real-estate?label=version)](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest)
 [![Contrôle de la mallette](https://github.com/agencekoeki/Claude-marketing-for-real-estate/actions/workflows/controle.yml/badge.svg)](https://github.com/agencekoeki/Claude-marketing-for-real-estate/actions/workflows/controle.yml)
@@ -23,6 +23,7 @@
 | **immo-annonce** | « l'annonce du T3 que je viens de rentrer » | une annonce vérifiée fait par fait, et l'ordre des photos |
 | **immo-reseaux-sociaux** | « qu'est-ce que je publie aujourd'hui ? » | le post du jour, décliné par plateforme, avec son visuel ou son carrousel prêt à téléverser |
 | **immo-penser-savoir** | « c'est vrai, ce que dit ChatGPT ? » | ce qui est su, ce qui est supposé, et la question qui tranche |
+| **immo-matinale** | « prépare ma matinée » | vos rendez-vous, les mails à traiter d'abord, vos relances prêtes et votre to-do du jour, en un message |
 
 ## Installer
 
@@ -32,13 +33,13 @@
 
 1. Dans Claude Desktop ou sur claude.ai, ouvrez **Personnaliser**, puis l'onglet **Plugins** — pas celui des connecteurs.
 2. Cliquez sur **Ajouter** (ou **+**), puis **Ajouter une place de marché** › **Ajouter à partir d'un référentiel**, collez : `https://github.com/agencekoeki/Claude-marketing-for-real-estate`, puis cliquez sur **Sync**.
-3. Sur la ligne **Mallette immo**, cliquez sur **Ajouter** : le plugin doit annoncer 5 compétences.
+3. Sur la ligne **Mallette immo**, cliquez sur **Ajouter** : le plugin doit annoncer 6 compétences.
 
 Les mises à jour arrivent par la synchronisation automatique de la place de marché : voir [Mettre à jour](#mettre-à-jour). Les intitulés des menus peuvent varier selon la version de l'application : le [guide d'installation](docs/installer.md) détaille chaque cas.
 
 ### Par fichiers, dans claude.ai
 
-Téléchargez les cinq outils de la dernière version — en `.zip` ou en `.skill`, c'est le même contenu —, puis importez-les un par un dans **Personnaliser › Compétences**, sans les décompresser :
+Téléchargez les six outils de la dernière version — en `.zip` ou en `.skill`, c'est le même contenu —, puis importez-les un par un dans **Personnaliser › Compétences**, sans les décompresser :
 
 | Outil | Télécharger |
 |---|---|
@@ -47,6 +48,7 @@ Téléchargez les cinq outils de la dernière version — en `.zip` ou en `.skil
 | immo-annonce | [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-annonce.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-annonce.skill) |
 | immo-reseaux-sociaux | [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-reseaux-sociaux.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-reseaux-sociaux.skill) |
 | immo-penser-savoir | [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-penser-savoir.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-penser-savoir.skill) |
+| immo-matinale | [.zip](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-matinale.zip) · [.skill](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest/download/immo-matinale.skill) |
 
 Sur la [page des versions](https://github.com/agencekoeki/Claude-marketing-for-real-estate/releases/latest), ne prenez pas les archives « Source code » : c'est le dépôt entier, pas un outil à importer.
 
@@ -142,7 +144,7 @@ flowchart LR
   MOI -.->|périmètre, lecture seule| PS
 ```
 
-- `skills/` — les cinq outils, lisibles tels quels
+- `skills/` — les six outils, lisibles tels quels
 - `skills/immo-init/references/maintenance.md` — les décisions tranchées, la publication d'une version, les scénarios de test
 - `python3 skills/immo-init/scripts/verifier-mallette.py skills --moteur` — le contrôle, sur votre machine
 - une idée, un problème : [ouvrez un signalement](https://github.com/agencekoeki/Claude-marketing-for-real-estate/issues/new/choose)

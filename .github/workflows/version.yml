@@ -27,7 +27,7 @@ jobs:
         run: python skills/immo-init/scripts/verifier-mallette.py skills --moteur || test $? -eq 1
       - name: Versions conformes à l'étiquette
         run: python .github/scripts/versions.py --verifier --etiquette "${GITHUB_REF_NAME}"
-      - name: Fabriquer les cinq outils, en .zip et en .skill
+      - name: Fabriquer les outils, en .zip et en .skill
         run: python .github/scripts/empaqueter.py dist
       - name: Publier la version
         env:
